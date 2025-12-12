@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+html, body {
+  overflow-x: hidden !important;
+}
+
+
+.bgimage {
+  
+  background-repeat: no-repeat;
+ background-size: cover;   /* 🟩 Makes the image fill the full area */
+  background-position: center;  /* 🟩 Centers the image */
+  width: 100%;
+  min-height: 100vh;            /* 🟩 Ensures hero takes full viewport height */
+  overflow-x: hidden !important;
+  position: relative;
+}
+
+
+.getstart{
+    background-color: #286754 !important;
+    width: 700px;
+    margin: 0 auto 10px;
+    border-radius: 30px;
+}
+
+.startbtn{
+    background-color: #43DD83 !important;
+    &:hover{
+        background-color: #5bd08c !important;
+    }
+}
